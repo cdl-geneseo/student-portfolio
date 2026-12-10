@@ -8,10 +8,10 @@ On theme activation, a home page with placeholder text and "Get Started" instruc
 
 - Replace the placeholder image with your own photo. If you don't want to include a photo of yourself, just delete that block from your page. 
 - Create an About page:
-    - Dashboard → Pages → Add New
+    - From the top of this page, + New → Page
     - Choose the “About Me” pattern.
 - Create a Portfolio page:
-    - Dashboard → Pages → Add New
+    - From the top of this page, + New → Pag
     - Choose the “Portfolio” pattern.
 - These pages will automatically be added to your site navigation. You can edit your site navigation anytime by going to Dashboard → Appearance → Editor → Navigation.
 - Replace the sample home page content with your own content.
