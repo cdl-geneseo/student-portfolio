@@ -6,7 +6,8 @@ On theme activation, a home page with placeholder text and "Get Started" instruc
 
 ## Get Started
 
-- Replace the placeholder image with your own photo. If you don't want to include a photo of yourself, just delete that block from your page. - Create an About page:
+- Replace the placeholder image with your own photo. If you don't want to include a photo of yourself, just delete that block from your page. 
+- Create an About page:
     - Dashboard → Pages → Add New
     - Choose the “About Me” pattern.
 - Create a Portfolio page:
