@@ -16,7 +16,7 @@ Welcome to Your Portfolio Site
 <figure class="wp-block-image aligncenter is-resized">
 <img
 src="<?php echo esc_url(
-    get_stylesheet_directory_uri() . '/images/profile-placeholder.png'
+    get_stylesheet_directory_uri() . '/images/profile-placeholder.jpg'
 ); ?>"
 alt="Replace this image with your photo"
 style="width:250px"
