@@ -45,7 +45,7 @@ If you want to keep things simple, though, you can stick with this starter theme
 
 <!-- wp:paragraph {"align":"center"} -->
 <p class="has-text-align-center">
-There's tons of information about designing and editing websites in WordPress on <a href="https://learn.wordpress.org/learning-pathway/user/" target="_blank">the WordPress website</a>.
+There's tons of information about designing and editing websites in WordPress on the <a href="https://learn.wordpress.org/learning-pathway/user/" target="_blank">WordPress website</a>.
 </p>
 <!-- /wp:paragraph -->
 
