@@ -45,7 +45,7 @@ Your site is using the theme Student Portfolio. It's a variant of <a href="https
 
 <!-- wp:paragraph {"align":"center"} -->
 <p class="has-text-align-center">
-But you're free to change themes and give your imagination free reign. Before doing so, we recommend you take a look at the tutorials on designing and editing websites available on the <a href="https://learn.wordpress.org/learning-pathway/user/" target="_blank">WordPress website</a>.
+But you're free to change themes and give your imagination free rein. Before doing so, we recommend you take a look at the tutorials on designing and editing websites available on the <a href="https://learn.wordpress.org/learning-pathway/user/" target="_blank">WordPress website</a>.
 </p>
 <!-- /wp:paragraph -->
 
