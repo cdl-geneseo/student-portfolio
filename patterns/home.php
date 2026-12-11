@@ -8,7 +8,7 @@
 
 <!-- wp:heading {"textAlign":"center","level":1} -->
 <h1 class="has-text-align-center">
-Welcome to Your Portfolio Site
+Welcome
 </h1>
 <!-- /wp:heading -->
 
@@ -26,26 +26,26 @@ style="width:250px"
 
 <!-- wp:paragraph {"align":"center"} -->
 <p class="has-text-align-center">
-This site is your academic portfolio. Replace the sample content
-with information about yourself and examples of your work.
+This is a starter site for an academic portfolio. With a little tweaking, 
+it can also work well for an organization or group project. 
 </p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"align":"center"} -->
 <p class="has-text-align-center">
-Maybe you already have a vision for your portfolio site. In that case, you can use the Dashboard to start creating new pages, change the site navigation, or even choose a new theme. 
+Replace the sample content on this site with content about yourself, your organization, or your project.
 </p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"align":"center"} -->
 <p class="has-text-align-center">
-If you want to keep things simple, though, you can stick with this starter theme and just add content. The theme you're currently working in is named "Student Portfolio." It's a child theme of the theme "<a href="https://wordpress.org/themes/ipsum/" target="_blank">Ipsum</a>," which is simple, elegant, and flexible. All the design options of Ipsum are available to you when using "Student Portfolio."
+Your site is using the theme Student Portfolio. It's a variant of <a href="https://wordpress.org/themes/ipsum/" target="_blank">Ipsum</a>, a simple, elegant, and flexible WordPress theme. All the design options of Ipsum are available to you when using Student Portfolio. If a student portfolio is indeed what you're here to create, we recommend keeping things simple by using this variant of Ipsum (WordPress calls it a "child theme") and simply adding your own content.  
 </p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"align":"center"} -->
 <p class="has-text-align-center">
-There's tons of information about designing and editing websites in WordPress on the <a href="https://learn.wordpress.org/learning-pathway/user/" target="_blank">WordPress website</a>.
+But you're free to change themes and give your imagination free reign. Before doing so, we recommend you take a look at the tutorials on designing and editing websites available on the <a href="https://learn.wordpress.org/learning-pathway/user/" target="_blank">WordPress website</a>.
 </p>
 <!-- /wp:paragraph -->
 
